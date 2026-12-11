@@ -91,7 +91,7 @@
         <div class="company__profile-info-item" data-aos="fade-up">
             <div class="company__profile-info-text">
                 <span class="company__profile-info-label">取扱保険会社</span>
-<span class="company__profile-info">AIG損害保険/三井住友海上火災保険/大同生命</span>
+<span class="company__profile-info">AIG損害保険/損害保険ジャパン/三井住友海上火災保険/大同生命/三井住友海上あいおい生命</span>
             </div>
         </div>
         <div class="company__profile-info-item" data-aos="fade-up">

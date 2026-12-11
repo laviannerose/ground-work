@@ -2006,27 +2006,94 @@ html {
     .top-partner__list {
       padding: 30px 0; } }
 
-.top-partner__img-wrapper {
-  width: 50%;
-  margin: 0 auto; }
-  @media screen and (max-width: 767px) {
-    .top-partner__img-wrapper {
-      width: 90%; } }
-
-.top-partner__img {
+.top-partner__logos {
   width: 100%;
-  height: auto; }
+  padding: 0 20px;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box; }
   @media screen and (max-width: 767px) {
-    .top-partner__img {
-      display: none; } }
+    .top-partner__logos {
+      padding: 0; } }
 
-.top-partner__img--sp {
-  display: none; }
+.top-partner__logo-row {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-wrap: wrap;
+      -ms-flex-wrap: wrap;
+          flex-wrap: wrap;
+  -webkit-box-pack: center;
+  -webkit-justify-content: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 30px 40px;
+  list-style: none;
+  margin: 0;
+  padding: 0; }
+  .top-partner__logo-row + .top-partner__logo-row {
+    margin-top: 40px; }
   @media screen and (max-width: 767px) {
-    .top-partner__img--sp {
-      width: 100%;
-      height: auto;
-      display: block; } }
+    .top-partner__logo-row {
+      -webkit-box-orient: vertical;
+      -webkit-box-direction: normal;
+      -webkit-flex-direction: column;
+          -ms-flex-direction: column;
+              flex-direction: column;
+      gap: 28px; }
+      .top-partner__logo-row + .top-partner__logo-row {
+        margin-top: 28px; } }
+
+.top-partner__logo {
+  max-width: 100%; }
+  .top-partner__logo img {
+    display: block;
+    width: 100%;
+    height: auto; }
+
+.top-partner__logo--aig {
+  width: 226px; }
+  @media screen and (max-width: 767px) {
+    .top-partner__logo--aig {
+      width: 190px; } }
+
+.top-partner__logo--sompo {
+  width: 290px; }
+  @media screen and (max-width: 767px) {
+    .top-partner__logo--sompo {
+      width: 230px; } }
+
+.top-partner__logo--ms {
+  width: 280px; }
+  @media screen and (max-width: 767px) {
+    .top-partner__logo--ms {
+      width: 218px; } }
+
+.top-partner__logo--daido {
+  width: 226px; }
+  @media screen and (max-width: 767px) {
+    .top-partner__logo--daido {
+      width: 190px; } }
+
+.top-partner__logo--msa {
+  width: 400px; }
+  @media screen and (max-width: 767px) {
+    .top-partner__logo--msa {
+      width: 300px; } }
+
+.top-partner__note {
+  font-size: 16px;
+  color: #1a1a1a;
+  text-align: center;
+  margin: 40px 0 0; }
+  @media screen and (max-width: 767px) {
+    .top-partner__note {
+      font-size: 13px;
+      margin-top: 28px; } }
 
 .top-recruit {
   background: #f3eac3;

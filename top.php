@@ -132,9 +132,17 @@
     <span class="top-partner__text" data-aos="fade-down">お客様の安心と安全をパートナー保険会社と共にお守りします。</span>
     <img class="top-partner__arrow" src="<?php echo get_template_directory_uri(); ?>/src/img/arrow.png" alt="arrow" data-aos="fade-down" />
     <div class="top-partner__list">
-        <div class="top-partner__img-wrapper">
-            <img class="top-partner__img" src="<?php echo get_template_directory_uri(); ?>/src/img/top-partner_list.png" data-aos="zoom-in" />
-            <img class="top-partner__img--sp" src="<?php echo get_template_directory_uri(); ?>/src/img/top-partner_list_sp.png" data-aos="zoom-in" />
+        <div class="top-partner__logos" data-aos="zoom-in">
+            <ul class="top-partner__logo-row">
+                <li class="top-partner__logo top-partner__logo--aig"><img src="<?php echo get_template_directory_uri(); ?>/src/img/partner-logos/logo_aig.png" alt="AIG損保" /></li>
+                <li class="top-partner__logo top-partner__logo--sompo"><img src="<?php echo get_template_directory_uri(); ?>/src/img/partner-logos/logo_sompo-japan.jpg" alt="損害保険ジャパン" /></li>
+                <li class="top-partner__logo top-partner__logo--ms"><img src="<?php echo get_template_directory_uri(); ?>/src/img/partner-logos/logo_ms_ib02.jpg" alt="三井住友海上" /></li>
+            </ul>
+            <ul class="top-partner__logo-row">
+                <li class="top-partner__logo top-partner__logo--daido"><img src="<?php echo get_template_directory_uri(); ?>/src/img/partner-logos/logo_daido.png" alt="大同生命" /></li>
+                <li class="top-partner__logo top-partner__logo--msa"><img src="<?php echo get_template_directory_uri(); ?>/src/img/partner-logos/logo_msa_lb02.jpg" alt="三井住友海上あいおい生命" /></li>
+            </ul>
+            <p class="top-partner__note">※当社は、上記保険会社の代理店です。</p>
         </div>
     </div>
 </div>
