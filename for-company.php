@@ -58,7 +58,7 @@
         <div class="for-company__insurance-tag"></div>
         <img class="for-company__insurance-img" src="<?php echo get_template_directory_uri(); ?>/src/img/for-company_05.png" alt="法人のお客様" />
         <span class="for-company__insurance-name">企業費用・利益総合保険</span>
-        <p class="for-company__insurance-text">火災や風水害など、災害や事故で店舗や工場が損害を受け、営業休止になった際の利益損失を補償します。</p>
+        <p class="for-company__insurance-text">火災や風水害など、災害や事故で店舗や工場が損害を受け、営業休止になった際の利益損失に備えます。</p>
     </div>
     <div class="for-company__insurance-item" data-aos="fade-up">
         <div class="for-company__insurance-tag"></div>
@@ -70,7 +70,7 @@
         <div class="for-company__insurance-tag"></div>
         <img class="for-company__insurance-img" src="<?php echo get_template_directory_uri(); ?>/src/img/for-company_07.png" alt="法人のお客様" />
         <span class="for-company__insurance-name">サイバーリスク保険</span>
-        <p class="for-company__insurance-text">個人情報の漏えい・サイバーセキュリティ事故など、企業を取り巻くサイバーリスクを包括的に補償します。</p>
+        <p class="for-company__insurance-text">個人情報の漏えい・サイバーセキュリティ事故など、企業を取り巻くサイバーリスクを包括的に備えます。</p>
     </div>
 </div>
 </section>
