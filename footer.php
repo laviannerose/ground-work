@@ -35,6 +35,14 @@
                 <a class="footer__link" href="/entry">エントリー</a>
                 <a class="footer__link" href="/contact">お問い合わせ</a>
             </div>
+            <?php /* 
+            <div class="footer__link-wrapper add-footer-links" style="margin-top:14px">
+                <a class="footer__link" href="/authority/">代理店の権限</a>
+                <a class="footer__link" href="/solicitation/">勧誘方針</a>
+                <a class="footer__link" href="/privacy-policy/">プライバシーポリシー</a>
+                <a class="footer__link" href="/accident/">事故時の受付</a>
+            </div>
+            */ ?>
         </div>
         </footer>
         <div class="footer__copyright-wrapper">
