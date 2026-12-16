@@ -1,0 +1,85 @@
+/* ==========================================================
+   Ground Work - fixed banner 「事故時の連絡先」 (TOP page only)
+   Color: blue #0A6FD6 (approved: C案 ブルー)
+   PC: 300 x 96px, 40px from right / 32px from bottom
+   SP: 220 x 64px, 14px from right / 20px from bottom
+   ========================================================== */
+.gw-accident{
+  --gw-bg:#0A6FD6; --gw-icon-bg:#FFFFFF; --gw-icon:#0A6FD6; --gw-en:#FFFFFF; --gw-arrow:#FFFFFF;
+  position:fixed; right:40px; bottom:32px; z-index:9000;
+  width:300px; height:96px;
+  font-family:"游ゴシック","Yu Gothic","游ゴシック体",YuGothic,sans-serif;
+  transition:opacity .3s ease, transform .3s ease;
+}
+.gw-accident *,.gw-accident *::before,.gw-accident *::after{ box-sizing:border-box; }
+
+.gw-accident__link{
+  position:absolute; inset:0;
+  display:flex; align-items:center; gap:14px; padding:0 16px 0 18px;
+  background:var(--gw-bg); border-radius:6px;
+  box-shadow:0 8px 24px rgba(60,25,30,.28);
+  color:#FFFFFF; text-decoration:none;
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+.gw-accident__link:hover{ transform:translateY(-3px); box-shadow:0 14px 30px rgba(60,25,30,.34); color:#FFFFFF; }
+.gw-accident__link:focus-visible{ outline:3px solid #D7B937; outline-offset:3px; }
+
+.gw-accident__icon{
+  flex:none; width:54px; height:54px; border-radius:50%;
+  background:var(--gw-icon-bg); color:var(--gw-icon);
+  display:flex; align-items:center; justify-content:center;
+}
+.gw-accident__icon svg{ width:28px; height:28px; }
+
+.gw-accident__text{ flex:1; min-width:0; display:flex; flex-direction:column; gap:2px; }
+.gw-accident__en{ font-family:sofia-pro,"Helvetica Neue",Arial,sans-serif; font-weight:700; font-size:11px; letter-spacing:.16em; line-height:1; color:var(--gw-en); }
+.gw-accident__sub{ font-weight:700; font-size:13px; line-height:1.3; }
+.gw-accident__main{ font-weight:900; font-size:21px; line-height:1.2; letter-spacing:.02em; }
+.gw-accident__arrow{ flex:none; width:18px; height:18px; color:var(--gw-arrow); }
+
+/* Close button: 28px circle, 44px tap area */
+.gw-accident__close{
+  position:absolute; top:-20px; right:-20px;
+  width:44px; height:44px; padding:0; margin:0;
+  border:0; background:transparent; cursor:pointer;
+  display:flex; align-items:center; justify-content:center;
+  -webkit-appearance:none; appearance:none;
+}
+.gw-accident__close span{
+  width:28px; height:28px; border-radius:50%;
+  background:#303030; border:2px solid #FFFFFF;
+  display:flex; align-items:center; justify-content:center;
+  box-shadow:0 2px 6px rgba(0,0,0,.25);
+  transition:background .2s ease;
+}
+.gw-accident__close:hover span{ background:#000000; }
+.gw-accident__close:focus-visible span{ outline:3px solid #D7B937; outline-offset:2px; }
+.gw-accident__close svg{ width:12px; height:12px; }
+
+/* Closed state */
+.gw-accident.is-hidden{ opacity:0; transform:translateY(16px); pointer-events:none; visibility:hidden; transition:opacity .3s ease, transform .3s ease, visibility 0s .3s; }
+
+/* ---------- SP (767px or less) ---------- */
+@media (max-width:767px){
+  .gw-accident{ right:14px; bottom:20px; width:220px; height:64px; }
+  .gw-accident__link{ gap:10px; padding:0 12px; box-shadow:0 6px 18px rgba(60,25,30,.3); }
+  .gw-accident__link:hover{ transform:none; }
+  .gw-accident__icon{ width:38px; height:38px; }
+  .gw-accident__icon svg{ width:20px; height:20px; }
+  .gw-accident__en{ display:none; }
+  .gw-accident__sub{ font-size:11px; }
+  .gw-accident__main{ font-size:16px; line-height:1.25; letter-spacing:0; }
+  .gw-accident__arrow{ width:14px; height:14px; }
+  .gw-accident__close{ right:-16px; }
+  .gw-accident__close span{ width:26px; height:26px; }
+  .gw-accident__close svg{ width:11px; height:11px; }
+}
+
+@media (prefers-reduced-motion:reduce){
+  .gw-accident,.gw-accident__link{ transition:none; }
+}
+@media print{ .gw-accident{ display:none; } }
+
+/* Keep the theme's fixed header and SP menu (.nav, z-index 999 in style.css) above the banner.
+   This file loads on the TOP page only, so other pages are not affected. */
+.nav{ z-index:9001; }
