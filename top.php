@@ -2,8 +2,8 @@
     /*Template Name: GroundWork Top Page*/
 
     // Fixed banner 「事故時の連絡先」 (TOP page only)
-    wp_enqueue_style('gw-accident-banner', get_template_directory_uri() . '/src/css/accident-banner.css', array(), '20261216');
-    wp_enqueue_script('gw-accident-banner', get_template_directory_uri() . '/src/js/accident-banner.js', array(), '20261216', true);
+    wp_enqueue_style('gw-accident-banner', get_template_directory_uri() . '/src/css/accident-banner.css', array(), null);
+    wp_enqueue_script('gw-accident-banner', get_template_directory_uri() . '/src/js/accident-banner.js', array(), null, true);
     // Print the banner HTML just before </body>, before the banner JS (footer scripts run at priority 20)
     add_action('wp_footer', function () {
 ?>

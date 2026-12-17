@@ -2,7 +2,7 @@
    After closing, it stays hidden until the browser tab/session is closed (sessionStorage).
    To show it again on every page load, set REMEMBER to false. */
 (function () {
-  var REMEMBER = true;
+  var REMEMBER = false;
   var KEY = 'gwAccidentBannerClosed';
 
   function init() {
