@@ -1,0 +1,156 @@
+@charset "UTF-8";
+/* ==========================================================
+   グランドワーク様　追加ページ用スタイル
+   既存の style.css の後に読み込みます（既存クラスは上書きしません）
+   色：ブラウン #3c191e / ゴールド #d7b937 / レッド #d73737 / クリーム #fbf8eb
+   ========================================================== */
+
+/* ---------- ページ上部の写真（既存写真＋ブラウンの重ね色） ---------- */
+.add-header__overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(60, 25, 30, .62); }
+
+/* ---------- 共通 ---------- */
+.add-wrapper { width: 75%; margin: 0 auto; color: #1a1a1a; font-weight: 500; }
+.add-wrapper *, .add-wrapper *::before, .add-wrapper *::after { box-sizing: border-box; }
+.add-wrapper p, .add-wrapper ul, .add-wrapper ol, .add-wrapper dl, .add-wrapper dd, .add-wrapper h2, .add-wrapper h3 { margin: 0; padding: 0; }
+.add-wrapper ul, .add-wrapper ol { list-style: none; }
+.add-wrapper a { color: #3c191e; }
+.add-wrapper a:focus-visible { outline: 3px solid #d7b937; outline-offset: 3px; }
+
+.add-wrapper .add-lead { margin: 50px 0 70px; font-family: "游明朝", "Yu Mincho", YuMincho, serif; font-size: 2.2rem; line-height: 2; text-align: justify; }
+.add-text { font-size: 1.7rem; line-height: 1.95; text-align: justify; }
+.add-text + .add-text { margin-top: 1em; }
+
+/* 見出し：番号（sofia-pro）＋日本語 */
+.add-section { margin-top: 70px; scroll-margin-top: 100px; }
+.add-heading { display: flex; align-items: baseline; padding-bottom: 12px; margin-bottom: 26px !important; border-bottom: 1px solid #3c191e; font-size: 2.4rem; font-weight: 600; line-height: 1.5; color: #3c191e; }
+.add-heading__num { flex: none; min-width: 56px; font-family: "sofia-pro", sans-serif; font-size: 3.6rem; font-weight: 500; line-height: 1; color: #d7b937; }
+.add-subheading { margin: 34px 0 10px !important; font-size: 1.9rem; font-weight: 600; line-height: 1.6; color: #3c191e; }
+
+/* 表（会社概要と同じ点線） */
+.add-table__row { display: flex; align-items: baseline; padding: 18px 15px; border-bottom: 1px dashed #3c191e; font-size: 1.8rem; line-height: 1.7; }
+.add-table__row dt { flex: none; width: 240px; padding-right: 20px; font-weight: 600; }
+.add-table__row dd { flex: 1; min-width: 0; }
+.add-company { display: block; }
+
+/* 箇条書き */
+.add-list > li { position: relative; padding-left: 26px; font-size: 1.7rem; line-height: 1.85; text-align: justify; }
+.add-list > li + li { margin-top: 12px; }
+.add-list > li::before { content: ''; position: absolute; left: 2px; top: .62em; width: 0; height: 0; border-style: solid; border-width: 10px 10px 0 0; border-color: #d7b937 transparent transparent transparent; }
+.add-list--tight > li + li { margin-top: 2px; }
+
+/* 項目番号つきリスト（（1）①など、原稿の番号をそのまま表示） */
+.add-numlist > li { display: flex; font-size: 1.7rem; line-height: 1.85; }
+.add-numlist > li + li { margin-top: 12px; }
+.add-numlist__num { flex: none; width: 3.2em; }
+.add-numlist__body { flex: 1; min-width: 0; text-align: justify; }
+.add-numlist .add-numlist { margin-top: 12px; }
+.add-numlist .add-numlist .add-numlist__num { width: 1.7em; }
+
+/* カード（保険のご紹介ページと同じ 金枠＋角の三角） */
+.add-cards { display: flex; justify-content: space-between; align-items: stretch; }
+.add-card { position: relative; width: calc(50% - 13px); padding: 44px 32px 36px; border: 1.5px solid #d7b937; }
+.add-card::before { content: ''; position: absolute; top: 0; left: 0; width: 0; height: 0; border-style: solid; border-width: 48px 48px 0 0; border-color: #d7b937 transparent transparent transparent; }
+.add-card__title { margin-bottom: 18px !important; font-size: 2.2rem; font-weight: 600; line-height: 1.5; text-align: center; color: #333; }
+
+/* 金色の角線で囲む枠（経営方針と同じ表現） */
+.add-frame { position: relative; margin-top: 50px; padding: 40px 50px; }
+.add-frame::before, .add-frame::after { content: ''; position: absolute; width: 60%; height: 62%; pointer-events: none; }
+.add-frame::before { top: 0; right: 0; border-top: 1.5px solid #d7b937; border-right: 1.5px solid #d7b937; }
+.add-frame::after { bottom: 0; left: 0; border-bottom: 1.5px solid #d7b937; border-left: 1.5px solid #d7b937; }
+.add-frame__text { font-family: "游明朝", "Yu Mincho", YuMincho, serif; font-size: 2.1rem; font-weight: 600; line-height: 1.9; }
+
+/* クリーム地の囲み */
+.add-box { margin: 26px 0; padding: 24px 30px; background: #fbf8eb; font-size: 1.8rem; font-weight: 600; line-height: 1.8; text-align: center; }
+
+/* 制定日・署名 */
+.add-sign { margin-top: 70px; font-size: 1.7rem; line-height: 1.9; display: flex; justify-content: flex-end; }
+.add-sign__name { font-weight: 600; }
+
+/* ---------- 取扱保険会社リンク ---------- */
+.add-links { margin-top: 16px !important; }
+
+/* ---------- プライバシーポリシー 目次 ---------- */
+.add-toc { margin: 0 0 20px; padding: 34px 40px; background: #fbf8eb; }
+.add-toc__list { columns: 2; column-gap: 40px; }
+.add-toc__list li { break-inside: avoid; display: flex; padding: 7px 0; font-size: 1.6rem; line-height: 1.6; }
+.add-toc__num { flex: none; width: 28px; font-family: "sofia-pro", sans-serif; font-size: 1.8rem; font-weight: 700; color: #a98c16; }
+.add-toc__list a { text-decoration: none; border-bottom: 1px dashed #3c191e; transition: opacity .3s ease-out; }
+.add-toc__list a:hover { opacity: .6; }
+
+/* ---------- 事故時の受付 ---------- */
+.add-accident { margin-top: 50px; padding: 44px 40px; background: #0A6FD6; color: #fff; text-align: center; }
+.add-accident__lead { font-size: 2.2rem; font-weight: 600; line-height: 1.6; }
+.add-wrapper .add-accident__tel { display: inline-flex; align-items: center; justify-content: center; margin: 18px 0 0; padding: 16px 50px; background: #fff; color: #0A6FD6; font-size: 5rem; font-weight: 700; line-height: 1.1; letter-spacing: .03em; text-decoration: none; transition: background .3s ease-out; }
+.add-wrapper .add-accident__tel:hover { background: #fbf8eb; }
+.add-accident__tel svg { flex: none; width: 42px; height: 42px; margin-right: 16px; }
+
+.add-note { margin-top: 18px !important; font-size: 1.5rem; line-height: 1.8; color: #4d4d4d; }
+
+
+.add-button-wrapper { margin-top: 50px; text-align: center; }
+.add-wrapper .add-button { display: inline-block; width: 350px; max-width: 100%; padding: 17px 0; background: #0A6FD6; color: #fff; font-size: 2rem; font-weight: 600; line-height: 1.5; text-align: center; text-decoration: none; transition: background .3s ease-out; }
+.add-wrapper .add-button:hover { 
+  /* background: #c0272d; */
+  opacity: 0.7;
+}
+/* ---------- フッター追加リンク ---------- */
+.add-footer-links { margin-top: 14px; }
+
+/* ---------- TOP：Our Partner のロゴ差し替え ---------- */
+.add-partner { display: flex; flex-direction: column; align-items: center; padding: 0 30px; }
+.add-partner__row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; }
+.add-partner__row + .add-partner__row { margin-top: 34px; }
+.add-partner__item { display: flex; align-items: center; justify-content: center; margin: 0 24px; }
+.add-partner__item img { display: block; width: 100%; height: auto; }
+.add-partner__item--aig { width: 226px; }
+.add-partner__item--sj { width: 290px; }
+.add-partner__item--ms { width: 280px; }
+.add-partner__item--daido { width: 226px; }
+.add-partner__item--msa { width: 400px; }
+.add-partner__note { margin: 40px 0 0; font-size: 1.6rem; font-weight: 500; line-height: 1.8; color: #1a1a1a; text-align: center; }
+
+/* ---------- タブレット ---------- */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .add-wrapper { width: 88%; }
+  .add-card { padding: 40px 24px 30px; }
+}
+
+/* ---------- スマートフォン ---------- */
+@media screen and (max-width: 767px) {
+  .add-wrapper { width: 90%; }
+  .add-wrapper .add-lead { margin: 30px 0 45px; font-size: 1.7rem; line-height: 1.9; }
+  .add-text, .add-list > li, .add-numlist > li { font-size: 1.5rem; }
+  .add-section { margin-top: 50px; scroll-margin-top: 80px; }
+  .add-heading { font-size: 1.9rem; margin-bottom: 20px !important; }
+  .add-heading__num { min-width: 38px; font-size: 2.8rem; }
+  .add-subheading { font-size: 1.7rem; }
+  .add-table__row { display: block; padding: 14px 4px; font-size: 1.5rem; }
+  .add-table__row dt { width: auto; padding: 0 0 2px; }
+  .add-numlist__num { width: 2.9em; }
+  .add-cards { display: block; }
+  .add-card { width: 100%; padding: 36px 20px 26px; }
+  .add-card + .add-card { margin-top: 16px; }
+  .add-card::before { border-width: 36px 36px 0 0; }
+  .add-card__title { font-size: 1.9rem; }
+  .add-frame { margin-top: 36px; padding: 28px 22px; }
+  .add-frame__text { font-size: 1.7rem; }
+  .add-box { padding: 18px; font-size: 1.5rem; text-align: left; }
+  .add-sign { margin-top: 45px; font-size: 1.5rem; }
+  .add-toc { padding: 22px 20px; }
+  .add-toc__list { columns: 1; }
+  .add-toc__list li { font-size: 1.5rem; padding: 9px 0; }
+  .add-accident { margin-top: 30px; padding: 28px 16px; }
+  .add-accident__lead { font-size: 1.7rem; }
+  .add-wrapper .add-accident__tel { display: flex; padding: 16px 8px; font-size: 3.2rem; }
+  .add-accident__tel svg { width: 28px; height: 28px; margin-right: 10px; }
+  .add-note { font-size: 1.4rem; }
+  .add-partner__row + .add-partner__row { margin-top: 0; }
+  .add-partner__item { margin: 14px 0; }
+  .add-partner__item--aig, .add-partner__item--daido { width: 190px; }
+  .add-partner__item--sj { width: 230px; }
+  .add-partner__item--ms { width: 218px; }
+  .add-partner__item--msa { width: 300px; }
+  .add-partner__row { flex-direction: column; }
+  .add-partner__note { margin-top: 24px; font-size: 1.3rem; }
+}
+@media (prefers-reduced-motion: reduce) { .add-wrapper * { transition: none !important; } }
