@@ -78,9 +78,9 @@
 .add-toc__list a:hover { opacity: .6; }
 
 /* ---------- 事故時の受付 ---------- */
-.add-accident { margin-top: 50px; padding: 44px 40px; background: #d73737; color: #fff; text-align: center; }
+.add-accident { margin-top: 50px; padding: 44px 40px; background: #0A6FD6; color: #fff; text-align: center; }
 .add-accident__lead { font-size: 2.2rem; font-weight: 600; line-height: 1.6; }
-.add-wrapper .add-accident__tel { display: inline-flex; align-items: center; justify-content: center; margin: 18px 0 0; padding: 16px 50px; background: #fff; color: #d73737; font-size: 5rem; font-weight: 700; line-height: 1.1; letter-spacing: .03em; text-decoration: none; transition: background .3s ease-out; }
+.add-wrapper .add-accident__tel { display: inline-flex; align-items: center; justify-content: center; margin: 18px 0 0; padding: 16px 50px; background: #fff; color: #0A6FD6; font-size: 5rem; font-weight: 700; line-height: 1.1; letter-spacing: .03em; text-decoration: none; transition: background .3s ease-out; }
 .add-wrapper .add-accident__tel:hover { background: #fbf8eb; }
 .add-accident__tel svg { flex: none; width: 42px; height: 42px; margin-right: 16px; }
 
@@ -88,8 +88,11 @@
 
 
 .add-button-wrapper { margin-top: 50px; text-align: center; }
-.add-wrapper .add-button { display: inline-block; width: 350px; max-width: 100%; padding: 17px 0; background: #d73737; color: #fff; font-size: 2rem; font-weight: 600; line-height: 1.5; text-align: center; text-decoration: none; transition: background .3s ease-out; }
-.add-wrapper .add-button:hover { background: #c0272d; }
+.add-wrapper .add-button { display: inline-block; width: 350px; max-width: 100%; padding: 17px 0; background: #0A6FD6; color: #fff; font-size: 2rem; font-weight: 600; line-height: 1.5; text-align: center; text-decoration: none; transition: background .3s ease-out; }
+.add-wrapper .add-button:hover { 
+  /* background: #c0272d; */
+  opacity: 0.7;
+}
 /* ---------- フッター追加リンク ---------- */
 .add-footer-links { margin-top: 14px; }
 

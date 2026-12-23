@@ -73,9 +73,9 @@
                         <span class="nav__menu nav__menu--english">recruit</span>
                         <span class="nav__menu">採用情報</span>
                     </a>
-                    <a class="nav__menu-item" href="https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3008053430/-fm__list/-tp__1/-mtmd__0/?from=list_item&usrclk_searchListCassette=PC-logoutJobSearchList_kyujinSearchResultCassetteArea_pos-1_size-E_jobDetailButton" target="_blank">
+                    <!-- <a class="nav__menu-item" href="https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3008053430/-fm__list/-tp__1/-mtmd__0/?from=list_item&usrclk_searchListCassette=PC-logoutJobSearchList_kyujinSearchResultCassetteArea_pos-1_size-E_jobDetailButton" target="_blank">
                         <img class="nav__menu-img" src="<?php echo get_template_directory_uri(); ?>/src/img/doda.png" alt=""/>
-                    </a>
+                    </a> -->
                     <a href="/entry" class="nav__contact-item nav__contact-item--yellow">
                         <span class="nav__contact nav__contact--english">Entry</span>
                         <span class="nav__contact">エントリー</span>
@@ -153,10 +153,10 @@
                 </span>
                 <img class="nav-sp__icon" src="<?php echo get_template_directory_uri(); ?>/src/img/nav_arrow.png" />
             </a>
-            <a class="nav-sp__link" href="https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3008053430/-fm__list/-tp__1/-mtmd__0/?from=list_item&usrclk_searchListCassette=PC-logoutJobSearchList_kyujinSearchResultCassetteArea_pos-1_size-E_jobDetailButton" target="_blank">
+            <!-- <a class="nav-sp__link" href="https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3008053430/-fm__list/-tp__1/-mtmd__0/?from=list_item&usrclk_searchListCassette=PC-logoutJobSearchList_kyujinSearchResultCassetteArea_pos-1_size-E_jobDetailButton" target="_blank">
                 <img class="nav__menu-img-sp" src="<?php echo get_template_directory_uri(); ?>/src/img/doda.png" alt="">
                 <img class="nav-sp__icon" src="<?php echo get_template_directory_uri(); ?>/src/img/nav_arrow.png" />
-            </a>
+            </a> -->
             <a class="nav-sp__link" href="/entry">
                 <span class="nav-sp__text">
                     <span class="nav-sp__text nav-sp__text--eng">entry</span>エントリー
